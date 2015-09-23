@@ -25,7 +25,6 @@ Boot the BBB, stop in U-Boot.
 
 The full mmcboot command is this:
 
-	mmcboot=
 	mmc dev ${mmcdev};
 	if mmc rescan;
 		then gpio set 54;
