@@ -1,4 +1,4 @@
-Tonight I typed a bad `uname_r` for my Beaglebone Black’s `/boot/uEnv.txt` parameters, and it took me a long while to figure out how to fix it. These steps seem like ridiculous overkill, so there’s probably an easier way, but I’m writing these down so I don’t forget.
+Tonight I typed a bad `uname_r` for my Beaglebone Black’s `/boot/uEnv.txt` parameters, and it took me a long while to figure out how to fix it. These steps seem like ridiculous overkill, so there’s probably an easier way, but I’m writing these down so I don’t forget. (Note: this is with U-Boot 2015.10-rc3-00001-gfb375b5 (Sep 10 2015 - 10:07:48 -0500)).
 
 Boot the BBB, stop in U-Boot.
 
@@ -107,4 +107,3 @@ The full mmcboot command is this:
 			fi;
 		done;
 	fi;
-
