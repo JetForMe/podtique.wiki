@@ -1,4 +1,4 @@
-Tonight I typed a bad uname_r for my Beaglebone Black’s /boot/uEnv.txt parameters, and it took me a long while to figure out how to fix it. These steps seem like ridiculous overkill, so there’s probably an easier way, but I’m writing these down so I don’t forget.
+Tonight I typed a bad `uname_r` for my Beaglebone Black’s `/boot/uEnv.txt` parameters, and it took me a long while to figure out how to fix it. These steps seem like ridiculous overkill, so there’s probably an easier way, but I’m writing these down so I don’t forget.
 
 Boot the BBB, stop in U-Boot.
 
