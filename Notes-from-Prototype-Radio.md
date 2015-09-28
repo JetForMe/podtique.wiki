@@ -1,6 +1,22 @@
 The original prototype works, but did several things differently. To help the development process for the newer version(s), here are some notes from the original.
 
-# Audio Hardware
+# Audio
+
+## ALSA Config
+
+	$ cat /etc/asound.conf 
+	pcm.!default {
+	  type plug
+	  slave {
+		pcm "hw:1,0"
+	  }
+	}
+	ctl.!default {
+	  type hw
+	  card 1
+	}
+
+## Hardware
 
 The original uses a USB audio sound card.
 
