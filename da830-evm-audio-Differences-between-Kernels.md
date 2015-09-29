@@ -1,4 +1,62 @@
-Using 4.1.4-ti-r9:
+Adding the overlay in 4.1.4-ti-r9:
+
+	[ 2294.150157] bone_capemgr bone_capemgr: part_number 'BB-ENABLE-PRU', version 'N/A'
+	[ 2294.150200] bone_capemgr bone_capemgr: slot #4: override
+	[ 2294.150217] bone_capemgr bone_capemgr: Using override eeprom data at slot 4
+	[ 2294.150235] bone_capemgr bone_capemgr: slot #4: 'Override Board Name,00A0,Override Manuf,BB-ENABLE-PRU'
+	[ 2294.150372] bone_capemgr:capemgr_load_slot:1148: bone_capemgr bone_capemgr: slot #4: Requesting part number/version based 'BB-ENABLE-PRU-00A0.dtbo
+	[ 2294.150391] bone_capemgr:capemgr_load_slot:1162: bone_capemgr bone_capemgr: slot #4: Requesting firmware 'BB-ENABLE-PRU-00A0.dtbo' for board-name 'Override Board Name', version '00A0'
+	[ 2294.151801] bone_capemgr:capemgr_load_slot:1171: bone_capemgr bone_capemgr: slot #4: dtbo 'BB-ENABLE-PRU-00A0.dtbo' loaded; converting to live tree
+	[ 2294.164511] gpio-of-helper ocp:gpio_helper: ready
+	[ 2294.168943] gpiolib_of:of_get_named_gpiod_flags:103: of_get_named_gpiod_flags: parsed 'gpio' property of node '//fixedregulator@1[0]' - status (0)
+	[ 2294.169234] core:print_constraints:836: lz-codec-reg: no parameters
+	[ 2294.169327] fixed:reg_fixed_voltage_probe:199: reg-fixed-voltage fixedregulator@1: lz-codec-reg supplying 0uV
+	[ 2294.173236] pruss_uio 4a300000.pruss: pins are not configured from the driver
+	[ 2294.187236] bone_capemgr bone_capemgr: slot #4: dtbo 'BB-ENABLE-PRU-00A0.dtbo' loaded; overlay id #0
+	[ 2294.234549] snd_soc_core:soc_bind_dai_link:938: davinci_evm sound: ASoC: binding TLV320AIC3X at idx 0
+	[ 2294.234583] davinci_evm sound: ASoC: CPU DAI (null) not registered
+	[ 2294.240805] davinci_evm sound: snd_soc_register_card failed (-517)
+	[ 2294.255076] gpiolib_of:of_get_named_gpiod_flags:103: of_get_named_gpiod_flags: parsed 'gpio-reset' property of node '/ocp/i2c@4819c000/tlv320aic3104@0[0]' - status (0)
+	[ 2294.255140] core:of_get_regulator:142: tlv320aic3x-codec 2-0018: Looking up IOVDD-supply from device tree
+	[ 2294.255247] core:of_get_regulator:142: tlv320aic3x-codec 2-0018: Looking up DVDD-supply from device tree
+	[ 2294.255312] core:of_get_regulator:142: tlv320aic3x-codec 2-0018: Looking up AVDD-supply from device tree
+	[ 2294.255381] core:of_get_regulator:142: tlv320aic3x-codec 2-0018: Looking up DRVDD-supply from device tree
+	[ 2294.255456] snd_soc_core:snd_soc_register_codec:3064: tlv320aic3x-codec 2-0018: codec register 2-0018
+	[ 2294.255493] snd_soc_core:snd_soc_register_dais:2590: tlv320aic3x-codec 2-0018: ASoC: dai register 2-0018 #1
+	[ 2294.255511] snd_soc_core:snd_soc_register_dais:2634: tlv320aic3x-codec 2-0018: ASoC: Registered DAI 'tlv320aic3x-hifi'
+	[ 2294.255530] snd_soc_core:snd_soc_register_codec:3138: tlv320aic3x-codec 2-0018: ASoC: Registered codec 'tlv320aic3x-codec.2-0018'
+	[ 2294.272552] base:of_property_match_string:1398: comparing tx with tx
+	[ 2294.272604] base:of_property_match_string:1398: comparing rx with tx
+	[ 2294.272616] base:of_property_match_string:1398: comparing rx with rx
+	[ 2294.272670] base:of_property_match_string:1398: comparing common with tx
+	[ 2294.272683] base:of_property_match_string:1398: comparing common with rx
+	[ 2294.272696] base:of_property_match_string:1398: comparing rx with tx
+	[ 2294.272706] base:of_property_match_string:1398: comparing rx with rx
+	[ 2294.279998] base:of_property_match_string:1398: comparing tx with tx
+	[ 2294.285315] snd_soc_core:snd_soc_register_dais:2590: davinci-mcasp 48038000.mcasp: ASoC: dai register 48038000.mcasp #1
+	[ 2294.285349] snd_soc_core:snd_soc_register_dais:2634: davinci-mcasp 48038000.mcasp: ASoC: Registered DAI '48038000.mcasp'
+	[ 2294.285507] snd_soc_core:snd_soc_add_platform:2892: davinci-mcasp 48038000.mcasp: ASoC: Registered platform '48038000.mcasp'
+	[ 2294.334313] snd_soc_core:soc_bind_dai_link:938: davinci_evm sound: ASoC: binding TLV320AIC3X at idx 0
+	[ 2294.334653] snd_soc_core:snd_soc_dapm_new_dai_widgets:3494: tlv320aic3x-codec 2-0018: ASoC: adding Playback widget
+	[ 2294.334684] snd_soc_core:snd_soc_dapm_new_dai_widgets:3513: tlv320aic3x-codec 2-0018: ASoC: adding Capture widget
+	[ 2294.335242] snd_soc_core:soc_probe_link_dais:1334: davinci_evm sound: ASoC: probe Podtique EVM dai link 0 late -2
+	[ 2294.335263] snd_soc_core:soc_probe_link_dais:1334: davinci_evm sound: ASoC: probe Podtique EVM dai link 0 late -1
+	[ 2294.335277] snd_soc_core:soc_probe_link_dais:1334: davinci_evm sound: ASoC: probe Podtique EVM dai link 0 late 0
+	[ 2294.335291] snd_soc_core:soc_probe_link_dais:1334: davinci_evm sound: ASoC: probe Podtique EVM dai link 0 late 1
+	[ 2294.335304] snd_soc_core:soc_probe_link_dais:1334: davinci_evm sound: ASoC: probe Podtique EVM dai link 0 late 2
+	[ 2294.335345] davinci_evm sound: ASoC: DAPM unknown pin MONO_LOUT
+	[ 2294.354337] snd_soc_core:soc_new_pcm:2510: davinci_evm sound: ASoC: registered pcm #0 AIC3X tlv320aic3x-hifi-0
+	[ 2294.357286] davinci_evm sound: tlv320aic3x-hifi <-> 48038000.mcasp mapping ok
+	[ 2294.357337] snd_soc_core:snd_soc_dapm_link_dai_widgets:3570: tlv320aic3x-codec 2-0018: Right ADC -> Capture
+	[ 2294.357359] snd_soc_core:snd_soc_dapm_link_dai_widgets:3570: tlv320aic3x-codec 2-0018: Left ADC -> Capture
+	[ 2294.357379] snd_soc_core:snd_soc_dapm_link_dai_widgets:3570: tlv320aic3x-codec 2-0018: Playback -> Right DAC
+	[ 2294.357394] snd_soc_core:snd_soc_dapm_link_dai_widgets:3570: tlv320aic3x-codec 2-0018: Playback -> Left DAC
+
+Adding the overlay in 4.2.1-bone2:
+
+
+
+Full dmesg 4.1.4-ti-r9:
 
 	root@beaglebone:/home/debian# echo BB-ENABLE-PRU > $SLOTS
 	root@beaglebone:/home/debian# dmesg
@@ -483,7 +541,7 @@ Using 4.1.4-ti-r9:
 	[ 2294.357379] snd_soc_core:snd_soc_dapm_link_dai_widgets:3570: tlv320aic3x-codec 2-0018: Playback -> Right DAC
 	[ 2294.357394] snd_soc_core:snd_soc_dapm_link_dai_widgets:3570: tlv320aic3x-codec 2-0018: Playback -> Left DAC
 
-Using 4.2.1-bone2:
+Full dmesg 4.2.1-bone2:
 
 	# echo BB-ENABLE-PRU > $SLOTS
 	# dmesg
