@@ -1,5 +1,5 @@
-	# uname -r
-	4.1.4-ti-r9
+Using 4.1.4-ti-r9:
+
 	root@beaglebone:/home/debian# echo BB-ENABLE-PRU > $SLOTS
 	root@beaglebone:/home/debian# dmesg
 	[    0.000000] Booting Linux on physical CPU 0x0
