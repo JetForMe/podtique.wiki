@@ -54,7 +54,38 @@ Adding the overlay in 4.1.4-ti-r9:
 
 Adding the overlay in 4.2.1-bone2:
 
-
+	[ 1144.730462] bone_capemgr bone_capemgr: part_number 'BB-ENABLE-PRU', version 'N/A'
+	[ 1144.730492] bone_capemgr bone_capemgr: slot #4: override
+	[ 1144.730506] bone_capemgr bone_capemgr: Using override eeprom data at slot 4
+	[ 1144.730521] bone_capemgr bone_capemgr: slot #4: 'Override Board Name,00A0,Override Manuf,BB-ENABLE-PRU'
+	[ 1144.730626] bone_capemgr:capemgr_load_slot:1148: bone_capemgr bone_capemgr: slot #4: Requesting part number/version based 'BB-ENABLE-PRU-00A0.dtbo
+	[ 1144.730643] bone_capemgr:capemgr_load_slot:1162: bone_capemgr bone_capemgr: slot #4: Requesting firmware 'BB-ENABLE-PRU-00A0.dtbo' for board-name 'Override Board Name', version '00A0'
+	[ 1144.736281] bone_capemgr:capemgr_load_slot:1171: bone_capemgr bone_capemgr: slot #4: dtbo 'BB-ENABLE-PRU-00A0.dtbo' loaded; converting to live tree
+	[ 1144.745769] gpio-of-helper ocp:gpio_helper: ready
+	[ 1144.746227] gpiolib_of:of_get_named_gpiod_flags:103: of_get_named_gpiod_flags: parsed 'gpio' property of node '//fixedregulator@1[0]' - status (0)
+	[ 1144.746441] core:print_constraints:844: lz-codec-reg: no parameters
+	[ 1144.746501] fixed:reg_fixed_voltage_probe:199: reg-fixed-voltage fixedregulator@1: lz-codec-reg supplying 0uV
+	[ 1144.749082] pruss_uio 4a300000.pruss: pins are not configured from the driver
+	[ 1144.760237] bone_capemgr bone_capemgr: slot #4: dtbo 'BB-ENABLE-PRU-00A0.dtbo' loaded; overlay id #0
+	[ 1144.894483] davinci_evm sound: ASoC: CPU DAI (null) not registered
+	[ 1144.900819] davinci_evm sound: snd_soc_register_card failed (-517)
+	[ 1144.909250] gpiolib_of:of_get_named_gpiod_flags:103: of_get_named_gpiod_flags: parsed 'gpio-reset' property of node '/ocp/i2c@4819c000/tlv320aic3104@0[0]' - status (0)
+	[ 1144.909295] core:of_get_regulator:143: tlv320aic3x-codec 2-0018: Looking up IOVDD-supply from device tree
+	[ 1144.909349] core:of_get_regulator:143: tlv320aic3x-codec 2-0018: Looking up DVDD-supply from device tree
+	[ 1144.909397] core:of_get_regulator:143: tlv320aic3x-codec 2-0018: Looking up AVDD-supply from device tree
+	[ 1144.909432] core:of_get_regulator:143: tlv320aic3x-codec 2-0018: Looking up DRVDD-supply from device tree
+	[ 1144.926564] davinci_evm sound: ASoC: CPU DAI (null) not registered
+	[ 1144.932889] davinci_evm sound: snd_soc_register_card failed (-517)
+	[ 1144.944102] base:of_property_match_string:1398: comparing tx with tx
+	[ 1144.944142] base:of_property_match_string:1398: comparing rx with tx
+	[ 1144.944150] base:of_property_match_string:1398: comparing rx with rx
+	[ 1144.944187] base:of_property_match_string:1398: comparing common with tx
+	[ 1144.944195] base:of_property_match_string:1398: comparing common with rx
+	[ 1144.944205] base:of_property_match_string:1398: comparing rx with tx
+	[ 1144.944213] base:of_property_match_string:1398: comparing rx with rx
+	[ 1144.946502] base:of_property_match_string:1398: comparing tx with tx
+	[ 1144.948166] davinci_evm sound: ASoC: DAPM unknown pin MONO_LOUT
+	[ 1144.960896] davinci_evm sound: tlv320aic3x-hifi <-> 48038000.mcasp mapping ok
 
 Full dmesg 4.1.4-ti-r9:
 
