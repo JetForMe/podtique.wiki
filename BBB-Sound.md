@@ -7,6 +7,12 @@ On the AM335x, digital sound is sent from the McASP interface to a CODEC (in thi
 * `arch/arm/mach-omap2/omap_hwmod_33xx_43xx_interconnect_data.c`
 * `drivers/clk/ti/clk-33xx.c`
 
+# Questions
+
+* Is da830 for playback only, and da850 for playback and capture?
+* What is "davinci-mcasp.0" vs "davinci-mcasp.1"? Seems like one can only do playback. The dai link for da830 (the one we were told to use in the DTS) connects to davinci-mcasp.1, which can only do playback. These may not be related to the mcasp0/1 peripheral on the SoC.
+*
+ 
 #### mcasp0
 
 `omap_hwmod_33xx_43xx_ipblock_data.c`
