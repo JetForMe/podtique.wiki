@@ -4,6 +4,7 @@ On the AM335x, digital sound is sent from the McASP interface to a CODEC (in thi
 * `sound/soc/davinci/davinci-evm.c`
 * `sound/soc/davinci/davinci-mcasp.c`
 * `arch/arm/mach-omap2/omap_hwmod_33xx_43xx_ipblock_data.c`
+* `arch/arm/mach-omap2/omap_hwmod_33xx_43xx_interconnect_data.c`
 * `drivers/clk/ti/clk-33xx.c`
 
 #### mcasp0
