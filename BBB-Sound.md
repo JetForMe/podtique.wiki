@@ -11,6 +11,8 @@ On the AM335x, digital sound is sent from the McASP interface to a CODEC (in thi
 
 `omap_hwmod_33xx_43xx_ipblock_data.c`
 
+The `da830_evm_dai` (corresponding to the DTS entry for the sound card) is found in `davinci-evm.c`.
+
 ### Setting Clocks
 
 The McASP (mcasp0) needs to generate the master clock. This is known as `mclk` to the CODEC, and `mcasp0_fck` to the mcasp0 peripheral on the AM335x. The driver data structure is `am33xx_mcasp0_hwmod` (defined in `omap_hwmod_33xx_43xx_ipblock_data`).
